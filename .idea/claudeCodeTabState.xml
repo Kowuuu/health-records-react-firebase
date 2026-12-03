@@ -9,7 +9,7 @@
               <option name="projectPath" value="C:\Users\Va\Downloads\health-records-react-firebase" />
               <option name="provider" value="claude" />
               <option name="cwd" value="C:\Users\Va\Downloads\health-records-react-firebase" />
-              <option name="model" value="claude-sonnet-5" />
+              <option name="model" value="claude-sonnet-5[1m]" />
               <option name="permissionMode" value="default" />
               <option name="claudeSupplierId" value="__session_supplier_unavailable__" />
               <option name="codexSupplierId" value="__session_supplier_unavailable__" />
